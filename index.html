@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Trip Planner App</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="index.css" />
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header>
+            <h1>
+                <i class="fa-solid fa-plane-departure"></i>
+                Trip Planner App
+            </h1>
+
+            <p>Plan your perfect journey easily ✈️</p>
+        </header>
+
+        <!-- Form Section -->
+        <section class="trip-form-section">
+
+            <div class="form-container">
+
+                <h2>
+                    <i class="fa-solid fa-map-location-dot"></i>
+                    Plan Your Trip
+                </h2>
+
+                <form id="tripForm">
+
+                    <div class="input-group">
+                        <label>Destination</label>
+                        <input type="text" id="destination"
+                            placeholder="Enter destination" />
+                    </div>
+
+                    <div class="input-group">
+                        <label>Number of Days</label>
+                        <input type="number" id="days"
+                            placeholder="Enter days" />
+                    </div>
+
+                    <div class="input-group">
+                        <label>Budget ($)</label>
+                        <input type="number" id="budget"
+                            placeholder="Enter budget" />
+                    </div>
+
+                    <div class="input-group">
+                        <label>Start Date</label>
+                        <input type="date" id="startDate" />
+                    </div>
+
+                    <div class="input-group">
+                        <label>End Date</label>
+                        <input type="date" id="endDate" />
+                    </div>
+
+                    <button type="submit" class="plan-btn">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        Plan Trip
+                    </button>
+
+                </form>
+            </div>
+        </section>
+
+        <!-- Random Destination -->
+        <section class="random-section">
+
+            <div class="section-header">
+
+                <h2>
+                    <i class="fa-solid fa-earth-americas"></i>
+                    Random Destination
+                </h2>
+
+                <button id="randomBtn">
+                    <i class="fa-solid fa-shuffle"></i>
+                    Suggest Place
+                </button>
+
+            </div>
+
+            <div id="randomDestination" class="destination-card">
+
+                <div class="empty-state">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <p>Click the button to get a random destination</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Trip Itinerary -->
+        <section class="itinerary-section">
+
+            <h2>
+                <i class="fa-solid fa-suitcase-rolling"></i>
+                Your Trips
+            </h2>
+
+            <div id="tripList" class="trip-list"></div>
+
+        </section>
+
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
